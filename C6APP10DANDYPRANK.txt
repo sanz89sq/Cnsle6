@@ -6,7 +6,10 @@
     "inappurshase": "disable",
     "interstitialtimer": 25,
     "adsclick": 60,
-   
+	
+    "buttonstore": "enable",
+    "linkredbubble": "https://www.redbubble.com/people/ChristianBoss/shop",
+    "linkteepublic": "https://www.teepublic.com/user/toonsworld",
 	
     "suspended": "no",
     "suspended_icon": "https://raw.githubusercontent.com/sanz89sq/Dandypixel2026/refs/heads/main/icoon.png",
