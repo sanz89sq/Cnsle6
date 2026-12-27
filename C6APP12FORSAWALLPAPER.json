@@ -1,0 +1,57 @@
+{
+  "AdsController": {
+    "adNetwork": "admob",
+    "ads": "enable",
+    "inapp": false,
+    "reviewpopup": "yes",
+    "costumbanner": "yes",
+    "testMode": false,
+
+    "pinterest_base": "https://api.pinterest.com/v3/pidgets/boards/Pebbleeu/",
+    "board0": "forsaken-wallpapers/pins/",
+    "board0_name": "Trending",
+    "board1": "forsaken/pins/",
+    "board1_name": "Featured",
+    "board2": "forsaken-fan-art/pins/",
+    "board2_name": "Fan art",
+    "board3": "forsaken-azure/pins/",
+    "board3_name": "Azure",
+    "board4": "forsaken-noli/pins/",
+    "board4_name": "Noli",
+    "board5": "forsaren-1x1x1x/pins/",
+    "board5_name": "1x1x1x",
+    "board6": "forsaken-coolkid/pins/",
+    "board6_name": "C00lkid",
+    "board7": "forsaken-characters/pins/",
+    "board7_name": "Others",
+
+
+    "admobInterstitial": "ca-app-pub-7757069622252358/2880805317",
+    "admobAppOpen": "ca-app-pub-7757069622252358/1196188558",
+    "admobRewarded": "ca-app-pub-7757069622252358/8268863364",
+    "admobNative": "ca-app-pub-7757069622252358/8266506703",
+
+    "applovinInterstitial": "c4aa67380e8d69b3",
+    "applovinAppOpen": "d589b65d52e07071",
+    "applovinRewarded": "70629a3f83860728",
+    "applovinNative": "c78019ab7e05f056",
+
+     "fanInterstitial": "1388106280016746_1388107366683304",
+    "fanNativeCard": "1388106280016746_1388108453349862",   
+    "fanNativeBanner":     "1388106280016746_1388109463349761",  
+    "fanRewarded": "1388106280016746_1388109816683059",
+
+    "reddbubleLink": "https://www.redbubble.com/people/ChristianBoss/shop?collections=4572605",
+    "teepublicLink": "https://www.teepublic.com/user/toonsworld/albums/535609-forsaken",
+    "banner_text": "Forsaken Shirts",
+
+    "merchpng1": "https://raw.githubusercontent.com/sanz89sq/cnsle2/refs/heads/main/shirt1.png",
+    "merchpng2": "https://raw.githubusercontent.com/sanz89sq/cnsle2/refs/heads/main/shirt2.png",
+    "merchpng3": "https://raw.githubusercontent.com/sanz89sq/cnsle2/refs/heads/main/shirt3.png",
+
+    "suspended": "no",
+    "suspended_icon": "https://raw.githubusercontent.com/sanz89sq/Dandypixel2026/refs/heads/main/icoon.png",
+    "suspended_link": "https://play.google.com/store/apps/details?id=com.BekoCanGames.GooGooGagaScaryFactory",
+    "suspended_message": "We have a new build — tap the image to download it."
+  }
+}
